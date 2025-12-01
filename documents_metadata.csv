@@ -1,0 +1,7 @@
+documentId,company,name,date,documentType,location,url
+abbvie_pipeline_2024,AbbVie,AbbVie Long-Term Guidance and Pipeline Update,2024-02-02,Pipeline Update,data/AbbVie Long-Term Guidance and Pipeline Update.pdf,
+bmy_q1_2024,Bristol Myers Squibb,BMY 2024 Q1 Results Investor Presentation,2024-04-25,Q1 Results,data/BMY-2024-Q1-Results-Investor-Presentation-with-Appendix.pdf,
+jnj_pipeline_2q2024,Johnson & Johnson,JNJ Pipeline 2Q2024,2024-06-30,Pipeline Update,data/JNJ-Pipeline-2Q2024.pdf,
+bayer_pipeline_2025,Bayer,Bayer R&D Pipeline Update July 2025,2025-07-24,Pipeline Update,data/ph-rd-pipeline-2025-07-24-update-20250725.pdf,
+pfizer_pipeline_3q2025,Pfizer,Pfizer R&D Pipeline Update 3Q2025,2025-11-04,Pipeline Update,data/Q3 2025 Pipeline Update_vFinal2.pdf,https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202025%20Pipeline%20Update_vFinal2.pdf
+

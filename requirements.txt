@@ -1,0 +1,23 @@
+# Core dependencies
+openai>=1.55.0
+neo4j>=5.25.0
+PyMuPDF>=1.24.0
+python-dotenv>=1.0.1
+
+# Async support
+aiohttp>=3.10.0
+asyncio>=3.4.3
+
+# Data validation
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+
+# Retry logic
+tenacity>=9.0.0
+
+# Logging
+structlog>=24.4.0
+
+# Utilities
+pandas>=2.2.0
+
