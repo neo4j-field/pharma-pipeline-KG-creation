@@ -39,8 +39,11 @@ python scripts/extract_entities.py --all --parallel 30      # ~3-4 minutes (344 
 python scripts/embed_pages.py --all                         # ~5 seconds (102 embeddings) [OPTIONAL]
 python scripts/postprocess_phase3b.py --all                 # ~30 seconds (454 relationships) [RECOMMENDED]
 
+
+
 # Done! Query your knowledge graph in Neo4j Browser
 ```
+a [dump of the database is also available here (560Mb)](https://drive.google.com/file/d/1Nk1SNk5Rsq6l9J2wiXf43i1OkRMobeAz/view?usp=sharing)
 
 ---
 
